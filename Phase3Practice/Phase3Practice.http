@@ -1,0 +1,11 @@
+@Phase3Practice_HostAddress = http://localhost:5079
+
+GET {{Phase3Practice_HostAddress}}/openapi/v1.json
+Accept: application/json
+
+###
+
+GET {{Phase3Practice_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###

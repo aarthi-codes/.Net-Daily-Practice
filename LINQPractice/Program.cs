@@ -3,6 +3,6 @@
     static void Main()
     {
 
-        WhereSelectOrder.Run();
+        CombinedPractice.Run();
     }
 }
