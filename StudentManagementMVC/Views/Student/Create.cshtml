@@ -1,22 +1,28 @@
-
 @model StudentManagementMVC.Models.Student
 
 <h2>Add New Student</h2>
 
-<form asp-controller="Student" asp-action="Create" method="post">
+<form asp-controller="Student"
+      asp-action="Create"
+      method="post">
 
-    <label>Name</label>
-    <input asp-for="Name" />
-    <br /><br />
+    <div>
+        <label asp-for="Name"></label>
+        <input asp-for="Name" />
+        <span asp-validation-for="Name"></span>
+    </div>
 
-    <label>Age</label>
-    <input asp-for="Age" />
-    <br /><br />
+    <div>
+        <label asp-for="Age"></label>
+        <input asp-for="Age" />
+        <span asp-validation-for="Age"></span>
+    </div>
 
-    <label>Email</label>
-    <input asp-for="Email" />
-    <br /><br />
+    <div>
+        <label asp-for="Email"></label>
+        <input asp-for="Email" />
+        <span asp-validation-for="Email"></span>
+    </div>
 
     <button type="submit">Add Student</button>
-
 </form>

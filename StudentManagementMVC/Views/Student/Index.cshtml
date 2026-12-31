@@ -1,6 +1,9 @@
+
 @model List<StudentManagementMVC.Models.Student>
 
 <h2>Student Management</h2>
+
+<a asp-controller="Student" asp-action="Create">Add New Student</a>
 
 <table border="1" cellpadding="10">
     <thead>
@@ -9,6 +12,7 @@
             <th>Name</th>
             <th>Age</th>
             <th>Email</th>
+            <th>Actions</th>
         </tr>
     </thead>
 
@@ -20,6 +24,18 @@
                 <td>@student.Name</td>
                 <td>@student.Age</td>
                 <td>@student.Email</td>
+                <td>
+                    <a asp-action="Edit" asp-route-id="@student.Id">
+                        Edit
+                    </a>
+
+                    <form asp-action="Delete"
+                          asp-route-id="@student.Id"
+                          method="post"
+                          style="display:inline">
+                        <button type="submit">Delete</button>
+                    </form>
+                </td>
             </tr>
         }
     </tbody>
